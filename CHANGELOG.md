@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented in this file.
 
+## [0.1.3](https://github.com/queso/threemf-to-glb/compare/v0.1.2...v0.1.3) (2026-12-24)
+
+
+### Documentation
+
+* add auto-merge rules ([#9](https://github.com/queso/threemf-to-glb/issues/9)) ([21df7cb](https://github.com/queso/threemf-to-glb/commit/21df7cbfed661fa7095cdc2850abc5986c330d15))
+
 ## [0.1.2](https://github.com/queso/threemf-to-glb/compare/v0.1.1...v0.1.2) (2026-11-25)
 
 
